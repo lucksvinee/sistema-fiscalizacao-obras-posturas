@@ -1,0 +1,14 @@
+# Ignorar ambiente virtual e caches do Python
+venv/
+__pycache__/
+
+# Ignorar banco de dados (Segurança)
+*.db
+*.sqlite3
+
+# Ignorar pacotes pesados do React
+painel-vistorias/node_modules/
+painel-vistorias/dist/
+
+# Ignorar variáveis de ambiente
+.env
